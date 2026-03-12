@@ -1,0 +1,47 @@
+[
+  {
+    "company_name": "Acme Manufacturing",
+    "company_domain": "acme-manufacturing.com",
+    "contact_name": "Sarah Chen",
+    "contact_email": "s.chen@acme-manufacturing.com",
+    "contact_title": "VP of Operations",
+    "industry": "Manufacturing",
+    "source": "conference-lead"
+  },
+  {
+    "company_name": "Midwest Pharma",
+    "company_domain": "midwest-pharma.com",
+    "contact_name": "Dr. James Wright",
+    "contact_email": "jwright@midwest-pharma.com",
+    "contact_title": "Chief Compliance Officer",
+    "industry": "Pharmaceutical",
+    "source": "linkedin-import"
+  },
+  {
+    "company_name": "Sunrise Healthcare",
+    "company_domain": "sunrise-healthcare.com",
+    "contact_name": "Lisa Patel",
+    "contact_email": "lpatel@sunrise-healthcare.com",
+    "contact_title": "Practice Manager",
+    "industry": "Healthcare",
+    "source": "referral"
+  },
+  {
+    "company_name": "Pacific Foods",
+    "company_domain": "pacific-foods.com",
+    "contact_name": "Robert Kim",
+    "contact_email": "robert.kim@pacific-foods.com",
+    "contact_title": "Director of Quality Assurance",
+    "industry": "Food Processing",
+    "source": "clay-import"
+  },
+  {
+    "company_name": "Great Plains Energy",
+    "company_domain": "greatplains-energy.com",
+    "contact_name": "Amanda Foster",
+    "contact_email": "afoster@greatplains-energy.com",
+    "contact_title": "EHS Manager",
+    "industry": "Energy",
+    "source": "outbound-list"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "clay-crm-pipeline",
+  "version": "1.0.0",
+  "description": "TypeScript toolkit for Clay.com data enrichment and CRM sync pipelines. Multi-source enrichment orchestration, validation gates, and webhook integration.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example": "tsx examples/example-pipeline.ts"
+  },
+  "keywords": [
+    "clay",
+    "crm",
+    "enrichment",
+    "pipeline",
+    "data-orchestration",
+    "webhook",
+    "gtm"
+  ],
+  "author": "Ari Davis",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
